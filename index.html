@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#06130D" id="metaTheme">
+  <title>Ivan's Nirmana Portfolio</title>
+  <meta name="description" content="Portfolio karya nirmana Ivan Permana Kusuma.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-stage="1">
+
+  <div class="bg" aria-hidden="true">
+    <div class="bg-table">
+      <div class="table-beam"></div>
+      <div class="table-glow"></div>
+      <div class="table-arc"></div>
+    </div>
+  </div>
+
+  <button class="top-pill home-btn" id="homeBtn" type="button" aria-label="Kembali ke awal" title="Kembali ke halaman awal">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M3 10.5L12 3l9 7.5"/>
+      <path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/>
+    </svg>
+    <span>Home</span>
+  </button>
+
+  <button class="top-pill theme-toggle" id="themeToggle" type="button" aria-label="Ganti ke mode terang" title="Ganti mode terang/gelap">
+    <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="4"/>
+      <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+    </svg>
+    <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+    </svg>
+    <span id="themeLabel">Terang</span>
+  </button>
+
+  <main>
+
+    <section class="stage is-active" id="stage-intro" data-stage="1" aria-label="Pengantar">
+      <div class="intro-shell">
+        <div class="intro-title-wrap" id="introTitleWrap">
+          <h1 class="intro-title" id="introTitle">Ivan's Nirmana Portfolio</h1>
+        </div>
+
+        <button class="hint-btn" id="introHint" type="button" inert>Klik untuk lanjutkan</button>
+
+        <div class="narration-wrap" id="narrationWrap">
+          <div class="narration-inner">
+            <p class="narration" id="introNarration">
+              <span>Berawal dari gagasan yang dituangkan dalam rancangan digital,</span>
+              <span>kemudian diwujudkan melalui goresan kuas di atas kertas linen.</span>
+              <span>Sebuah perjalanan sederhana dalam menerjemahkan imajinasi</span>
+              <span>menjadi bentuk, komposisi, dan harmoni warna.</span>
+            </p>
+          </div>
+        </div>
+
+        <button class="btn-text" id="introNext" type="button" inert>Lanjutkan</button>
+      </div>
+    </section>
+
+    <section class="stage" id="stage-profile" data-stage="2" aria-label="Profil singkat" inert>
+      <div class="profile-shell">
+        <article class="profile ktp reveal" style="--i:0" aria-label="Kartu identitas author">
+          <header class="ktp-head">
+            <span class="ktp-mark" aria-hidden="true"></span>
+            <p class="ktp-title">Kartu Identitas Author · Polimedia Jakarta</p>
+          </header>
+          <div class="ktp-body">
+            <dl class="ktp-fields">
+              <div class="ktp-row"><dt>NIM / ID</dt><dd class="is-num">2690343065</dd></div>
+              <div class="ktp-row"><dt>Nama</dt><dd class="is-name">IVAN PERMANA KUSUMA</dd></div>
+              <div class="ktp-row"><dt>Program Studi</dt><dd>D4 Teknologi Rekayasa Multimedia</dd></div>
+              <div class="ktp-row"><dt>Peran</dt><dd>Author &amp; Web Developer</dd></div>
+              <div class="ktp-row ktp-note"><dt>Keterangan</dt><dd>Pembuat karya nirmana dalam portfolio ini sekaligus pengembang web.</dd></div>
+            </dl>
+            <figure class="photo ktp-photo" id="profilePhoto">
+              <div class="ph" aria-hidden="true"><span>IP</span><small>assets/profil.webp</small></div>
+              <img id="profileImg" src="assets/profil.webp" alt="Foto profil Ivan Permana Kusuma" decoding="async">
+            </figure>
+          </div>
+        </article>
+        <button class="btn-text btn-flow" id="profileNext" type="button" inert>Lanjutkan</button>
+      </div>
+    </section>
+
+    <section class="stage" id="stage-home" data-stage="3" aria-label="Beranda" inert>
+      <div class="home">
+        <header class="home-head reveal" style="--i:0">
+          <p class="kicker">Pilih Kartu Karya</p>
+          <h2>Karya Nirmana</h2>
+          <p class="sub">Tujuh karya dari rancangan digital hingga goresan kuas. Pilih satu kartu di atas meja untuk membuka detailnya.</p>
+          <div class="mobile-progress" id="mobileProgress" aria-live="polite">
+            <span class="progress-dot" aria-hidden="true"></span>
+            <span id="progressText">0 / 7 Unlocked</span>
+          </div>
+          <p class="deal-status" id="dealStatus" aria-live="polite">Mengocok dek karya...</p>
+        </header>
+
+        <div class="poker-table" id="pokerTable" aria-label="Meja karya terbuka">
+          <p class="table-empty-hint" id="tableEmptyHint">Geser kipas kartu di bawah &amp; ketuk kartu tengah untuk membuka</p>
+          <div class="table-rows">
+            <div class="table-row" id="tableRowTop"></div>
+            <div class="table-row" id="tableRowBottom"></div>
+          </div>
+        </div>
+
+        <div class="hand-zone" id="handZone">
+          <div class="swipe-guide" id="swipeGuide" aria-hidden="true">
+            <p class="swipe-guide-text">Geser kiri atau kanan untuk memilih kartu</p>
+            <div class="swipe-guide-track">
+              <svg class="swipe-chev swipe-chev-l" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6l-6 6 6 6"/><path d="M20 6l-6 6 6 6" opacity=".45"/></svg>
+              <svg class="swipe-hand" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 14a8 8 0 0 1-8 8"/><path d="M18 11v-1a2 2 0 0 0-2-2a2 2 0 0 0-2 2"/><path d="M14 10V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1"/><path d="M10 9.5V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v10"/><path d="M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg>
+              <svg class="swipe-chev swipe-chev-r" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/><path d="M4 6l6 6-6 6" opacity=".45"/></svg>
+            </div>
+          </div>
+          <ul class="deck" id="works"></ul>
+
+          <button class="mobile-reset-btn" id="mobileResetBtn" type="button" aria-label="Kocok dan atur ulang kartu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 3h5v5"/>
+              <path d="M4 20L21 3"/>
+              <path d="M21 16v5h-5"/>
+              <path d="M15 15l6 6"/>
+              <path d="M4 4l5 5"/>
+            </svg>
+            <span>Shuffle &amp; Reset</span>
+          </button>
+        </div>
+
+        <footer class="home-foot reveal" style="--i:4">© 2026 Ivan Permana Kusuma · Koleksi Nirmana</footer>
+      </div>
+    </section>
+
+  </main>
+
+  <template id="cardTpl">
+    <li class="card-slot">
+      <a class="tarot-card">
+        <div class="tarot-top">
+          <span class="tarot-num"></span>
+          <span class="tarot-badge"></span>
+          <span class="tarot-suit" aria-hidden="true"></span>
+        </div>
+        <figure class="card-media">
+          <div class="ph" aria-hidden="true"><span></span><small></small></div>
+          <img decoding="async" alt="">
+        </figure>
+        <div class="card-body">
+          <h3></h3>
+          <p></p>
+          <span class="card-cta">Buka kartu →</span>
+        </div>
+      </a>
+    </li>
+  </template>
+
+  <template id="tableCardTpl">
+    <button class="table-card" type="button">
+      <span class="table-card-num"></span>
+      <figure class="table-card-media">
+        <div class="ph" aria-hidden="true"><span></span><small></small></div>
+        <img decoding="async" alt="">
+      </figure>
+      <span class="table-card-title"></span>
+    </button>
+  </template>
+
+  <div class="portal-overlay" id="portalOverlay" aria-hidden="true">
+    <div class="portal-blur"></div>
+    <div class="portal-glow"></div>
+    <svg class="portal-cracks" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+      <g fill="none" stroke-linecap="round">
+        <path class="crack c1" d="M200 200 L165 142 L132 108 L92 52"/>
+        <path class="crack c2" d="M200 200 L248 148 L292 120 L345 72"/>
+        <path class="crack c3" d="M200 200 L264 218 L315 244 L368 292"/>
+        <path class="crack c4" d="M200 200 L146 254 L108 296 L58 344"/>
+        <path class="crack c5" d="M200 200 L204 128 L188 76 L208 18"/>
+        <path class="crack c6" d="M200 200 L195 272 L214 328 L192 385"/>
+        <path class="crack c7" d="M165 142 L120 156 L68 144"/>
+        <path class="crack c8" d="M248 148 L298 164 L358 158"/>
+      </g>
+    </svg>
+    <div class="portal-flash"></div>
+  </div>
+
+  <div class="card-modal" id="cardModal" aria-hidden="true" inert>
+    <div class="card-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Tutup detail karya">×</button>
+      <div class="modal-grid">
+        <figure class="modal-media" id="modalMedia">
+          <div class="ph" aria-hidden="true"><span id="modalPhNum"></span><small id="modalPhPath"></small></div>
+          <img id="modalImg" alt="" decoding="async">
+        </figure>
+        <div class="modal-info">
+          <p class="modal-index" id="modalIndex"></p>
+          <h2 class="modal-title" id="modalTitle"></h2>
+          <p class="modal-meta" id="modalMeta"></p>
+          <p class="modal-desc" id="modalDesc"></p>
+          <div class="modal-actions">
+            <button class="modal-back" id="modalBack" type="button">← Kembali ke Meja</button>
+            <a class="modal-sublink" id="modalSubLink" href="./nirmana-nusantara/index.html" hidden>Masuk ke Sub-bab →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
